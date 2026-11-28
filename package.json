@@ -1,0 +1,13 @@
+{
+  "name": "aztennis-apresentacao",
+  "private": true,
+  "type": "module",
+  "description": "Prints e README de apresentação do site AZ Tennis, gerados a partir do código do site.",
+  "scripts": {
+    "capturar": "node scripts/capturar.mjs",
+    "atualizar": "bash scripts/atualizar.sh"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
