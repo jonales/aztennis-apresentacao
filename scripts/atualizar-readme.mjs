@@ -8,14 +8,16 @@ import { fileURLToPath } from 'node:url';
 const README = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'README.md');
 const [hash = '', dataIso = '', ...msg] = process.argv.slice(2);
 
-const data = new Date(dataIso || Date.now()).toLocaleString('pt-BR', {
+const formatar = (d) => new Date(d).toLocaleString('pt-BR', {
     timeZone: 'America/Sao_Paulo', dateStyle: 'long', timeStyle: 'short'
 });
+const geradoEm = formatar(Date.now());
+const commitEm = dataIso ? formatar(dataIso) : '';
 const mensagem = msg.join(' ').split('\n')[0].replace(/[<>]/g, '').trim();
 
 const bloco = [
     '<!-- ATUALIZACAO:INICIO -->',
-    `Prints gerados em **${data}**, a partir do commit \`${hash.slice(0, 7)}\` do site${mensagem ? `: _${mensagem}_` : ''}.`,
+    `Prints gerados em **${geradoEm}**, a partir do commit \`${hash.slice(0, 7)}\` do site${commitEm ? ` (${commitEm})` : ''}${mensagem ? `: _${mensagem}_` : ''}.`,
     '<!-- ATUALIZACAO:FIM -->'
 ].join('\n');
 
