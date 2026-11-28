@@ -10,7 +10,7 @@ O cliente escolhe os produtos no site e fecha o pedido pelo WhatsApp, com a list
 **Site:** [aztennis.com.br](https://aztennis.com.br)
 
 <!-- ATUALIZACAO:INICIO -->
-Prints gerados em **27 de novembro de 2026 às 21:12**, a partir do commit `695ec49` do site: _Revisa API, código e visual do site_.
+Prints gerados em **27 de novembro de 2026 às 23:24**, a partir do commit `7e4c95f` do site (27 de novembro de 2026 às 23:23): _Atualiza o repositório de apresentação a cada commit na main_.
 <!-- ATUALIZACAO:FIM -->
 
 ## Como o cliente compra
